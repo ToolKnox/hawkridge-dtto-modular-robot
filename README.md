@@ -114,6 +114,7 @@ Dtto Modular Robot by Alberto Molina Perez (otrebla333), Universitat Rovira i Vi
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-dtto-modular-robot/bill-of-material.html) - click straight through to each part.
 - [Bill of Material (PDF)](docs/Dtto%20Modular%20Self-Reconfigurable%20Robot%20v2%20-%20Arduino%20Nano%20Snake%20Module%20-%20remix%20of%20Dtto%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Dtto%20Modular%20Self-Reconfigurable%20Robot%20v2%20-%20Arduino%20Nano%20Snake%20Module%20-%20remix%20of%20Dtto%20-%20Build%20Guide.pdf)
 
